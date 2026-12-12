@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Candela Domeniconi · Content creator y estrategia de marketing digital</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FAF5EE;--nude:#EADBCB;--rose:#E6C4B8;--brown:#5B3A2E;--ink:#1A1412;--mute:#6f5d52;--line:#d8c7b6;--card:#F3E7DA;--dk:#1A1412;--dkt:#FAF5EE;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1A1412;--nude:#2c221d;--rose:#5a3f38;--brown:#E6C4B8;--ink:#FAF5EE;--mute:#b9a698;--line:#43342c;--card:#251c17;--dk:#EADBCB;--dkt:#1A1412;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1A1412;--nude:#2c221d;--rose:#5a3f38;--brown:#E6C4B8;--ink:#FAF5EE;--mute:#b9a698;--line:#43342c;--card:#251c17;--dk:#EADBCB;--dkt:#1A1412;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+nav b{font:600 13px Inter;letter-spacing:.18em}
+nav div{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+nav a{color:var(--mute);text-decoration:none;font-size:14px}
+nav a:hover,nav a:focus-visible{color:var(--ink);outline:none}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1;letter-spacing:-.015em}
+em{font-style:italic;font-weight:400}
+.k{font:500 12px Inter;letter-spacing:.22em;text-transform:uppercase;color:var(--brown);margin-bottom:14px;display:block}
+.hero{padding:64px 0 56px}
+h1{font-size:clamp(58px,14vw,132px)}
+.role{font:italic 400 clamp(24px,4.6vw,38px)/1.15 'Cormorant Garamond',serif;margin:22px 0 14px;max-width:24ch}
+.hero p.l{max-width:50ch;color:var(--mute);font-size:18px;margin-bottom:28px}
+.btn{display:inline-block;padding:14px 26px;border-radius:99px;background:var(--dk);color:var(--dkt);text-decoration:none;font-weight:500;font-size:15px;margin:0 8px 10px 0}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+.plat{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.plat span,.chips span{padding:7px 15px;border-radius:99px;background:var(--rose);color:#3a2219;font-size:14px;font-weight:500}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .plat span,:root:not([data-theme="light"]) .chips span{color:#FAF5EE}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:24px 14px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:500 clamp(30px,6vw,50px)/1 'Cormorant Garamond',serif}
+.stats span{font-size:13px;color:var(--mute)}
+section{padding:72px 0}
+h2{font-size:clamp(40px,8vw,68px);margin-bottom:30px}
+.two{display:grid;gap:32px}
+.lede{font-size:clamp(19px,2.6vw,23px);line-height:1.45;max-width:34ch}
+.sk{display:grid;gap:12px;margin-top:6px}
+.sk div{background:var(--card);padding:18px 20px;border-radius:10px}
+.sk b{display:block;font-size:14px;margin-bottom:6px}
+.sk p{font-size:14.5px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.alt{background:var(--nude)}
+.srv{display:grid;gap:14px}
+.srv div{background:var(--bg);padding:26px;border-radius:12px}
+.srv h3{font-size:30px;margin-bottom:8px}
+.srv p{color:var(--mute);font-size:15px}
+.srv small{display:block;margin-top:14px;font-size:12.5px;letter-spacing:.04em;color:var(--brown);font-weight:500}
+.case{display:grid;gap:26px;background:var(--card);padding:26px;border-radius:14px;margin-bottom:18px}
+.case h3{font-size:clamp(34px,6vw,48px)}
+.case .s{font:500 12px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:8px 0 14px}
+.case p{max-width:44ch}
+.case ul{list-style:none;padding:0;margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+.case li{border:1px solid var(--line);padding:5px 12px;border-radius:99px;font-size:13.5px}
+.reels{display:flex;gap:12px;overflow-x:auto}
+.reel{flex:0 0 auto;width:min(44vw,190px)}
+.reel img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;border-radius:10px}
+.reel b{display:block;margin-top:8px;font:500 28px 'Cormorant Garamond',serif}
+.reel small{color:var(--mute);font-size:13px}
+.met{display:grid;gap:0;counter-reset:s}
+.met div{padding:22px 0;border-top:1px solid var(--line);display:grid;gap:4px}
+.met b{font:500 28px 'Cormorant Garamond',serif}
+.met p{color:var(--mute);font-size:15px;max-width:52ch}
+.proj{display:grid;gap:18px;margin-bottom:34px}
+.proj img{width:100%;display:block;border-radius:12px;object-fit:cover}
+.proj .ph{display:grid;gap:10px}
+.pill{display:inline-block;background:var(--rose);color:#3a2219;padding:4px 12px;border-radius:99px;font-size:12px;font-weight:500;margin-bottom:12px}
+.proj h3{font-size:clamp(32px,6vw,46px)}
+.proj p{color:var(--mute);margin-top:10px;max-width:42ch}
+.cta{background:var(--dk);color:var(--dkt);padding:84px 0}
+.cta h2{font-size:clamp(44px,10vw,90px)}
+.cta .lede{margin-bottom:30px}
+.cta .btn{background:var(--dkt);color:var(--dk)}
+.cta .btn.o{background:none;color:var(--dkt);box-shadow:inset 0 0 0 1.5px var(--dkt)}
+footer{padding:22px 0;color:var(--mute);font-size:13px}
+@media(min-width:800px){.two{grid-template-columns:1fr 1fr;gap:64px}.srv{grid-template-columns:1fr 1fr}.case{grid-template-columns:1fr 1fr;padding:40px;align-items:center}.proj{grid-template-columns:1fr 1.2fr;align-items:center;gap:40px}.met div{grid-template-columns:90px 260px 1fr;align-items:baseline}}
+</style></head><body>
+<nav><div class="w"><b>CANDELA STUDIO</b><div><a href="#sobre-mi">Sobre mí</a><a href="#servicios">Servicios</a><a href="#casos">Casos</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<span class="k">Content creator · Estrategia de marketing digital</span>
+<h1>Candela<br><em>Domeniconi</em></h1>
+<p class="role">Contenido que conecta, marcas que crecen.</p>
+<p class="l">Creo contenido UGC y estrategias de redes para marcas de Zona Norte que quieren ganar visibilidad, construir comunidad y vender más.</p>
+<a class="btn" href="#contacto">Trabajemos juntos</a><a class="btn o" href="#casos">Ver casos</a>
+<div class="plat"><span>Instagram</span><span>TikTok</span><span>Tienda Nube</span><span>Reels &amp; video corto</span></div>
+</div></header>
+
+<div class="w"><div class="stats">
+<div><b>54,6 mil</b><span>vistas en 3 reels destacados</span></div>
+<div><b>3</b><span>plataformas: Instagram, TikTok y Tienda Nube</span></div>
+<div><b>+2</b><span>rubros: calzado e inmobiliaria</span></div></div></div>
+
+<section id="sobre-mi"><div class="w two">
+<div><span class="k">Sobre mí</span><h2>Estrategia <em>y</em> creatividad</h2>
+<p class="lede">Combino marketing digital, comunicación y producción audiovisual para que cada pieza tenga un objetivo claro: atraer, conectar y convertir.</p>
+<div class="chips"><span>Contenido UGC</span><span>Estrategia de contenido</span><span>Social media</span><span>E-commerce</span><span>Storytelling</span><span>Branding</span></div></div>
+<div class="sk">
+<div><b>Marketing y e-commerce</b><p>Experiencia en marketing digital y venta online, con foco en comunicar producto y propuesta de valor.</p></div>
+<div><b>Producción de contenido</b><p>Fotos, videos, Reels y TikToks pensados para cada marca y cada plataforma.</p></div>
+<div><b>Comunicación de marca</b><p>Tono de voz, guiones y planificación para sostener una identidad coherente.</p></div></div>
+</div></section>
+
+<section id="servicios" class="alt"><div class="w">
+<span class="k">Servicios</span><h2>Cómo puedo <em>ayudarte</em></h2>
+<div class="srv">
+<div><h3>Creación de contenido UGC</h3><p>Fotos y videos con estética nativa de redes, adaptados a tu marca y a tu público.</p><small>UGC · Producción audiovisual</small></div>
+<div><h3>Estrategia de contenido</h3><p>Diagnóstico, enfoque, pilares de contenido y calendario editorial según tus objetivos.</p><small>Calendario editorial · Pilares</small></div>
+<div><h3>Reels, TikTok y edición</h3><p>Guiones y edición de video corto con un estilo dinámico, prolijo y pensado para retener.</p><small>Video corto · Guion · Edición</small></div>
+<div><h3>Gestión de redes</h3><p>Planificación, publicación y seguimiento: qué publicar, cuándo y con qué objetivo.</p><small>Community management · Social media</small></div>
+</div></div></section>
+
+<section id="casos"><div class="w">
+<span class="k">Casos reales</span><h2>Marcas con las que <em>trabajé</em></h2>
+<div class="case"><div><h3>Tanna de Alma</h3><p class="s">Calzado femenino · E-commerce</p>
+<p>Contenido y comunicación digital para una marca de calzado con identidad propia, con foco en mostrar producto y promociones.</p>
+<ul><li>Fotos y videos</li><li>Reels</li><li>Planificación de contenido</li><li>Gestión de redes</li></ul></div>
+<div class="reels"><div class="reel"><img alt="Reel de Tanna de Alma con una bota metalizada" src="assets/reel-tanna-28k.jpg"><b>28,2 mil</b><small>vistas</small></div>
+<div class="reel"><img alt="Reel de Tanna de Alma con botas sobre una mesa" src="assets/reel-mieres-10k.jpg"><b>16,1 mil</b><small>vistas</small></div></div></div>
+<div class="case"><div><h3>Mieres Propiedades</h3><p class="s">Inmobiliaria · Zona Norte</p>
+<p>Contenido audiovisual para comunicar propiedades, servicios y la propuesta de valor de la inmobiliaria.</p>
+<ul><li>Registro y edición</li><li>Reels de presentación</li><li>Contenido para redes</li><li>Planificación mensual</li></ul></div>
+<div class="reels"><div class="reel"><img alt="Reel de Mieres Propiedades" src="assets/reel-tanna-16k.jpg"><b>10,3 mil</b><small>vistas</small></div></div></div>
+</div></section>
+
+<section id="proceso" class="alt"><div class="w">
+<span class="k">Proceso</span><h2>Un método <em>simple</em></h2>
+<div class="met">
+<div><b>01</b><b>Diagnóstico</b><p>Entiendo tu marca, tu público y qué querés lograr.</p></div>
+<div><b>02</b><b>Estrategia</b><p>Defino pilares, formatos y un calendario de contenido.</p></div>
+<div><b>03</b><b>Producción</b><p>Grabo y edito fotos, Reels y TikToks con identidad de marca.</p></div>
+<div><b>04</b><b>Publicación y mejora</b><p>Publico, reviso qué funciona y ajusto el contenido.</p></div>
+</div></div></section>
+
+<section id="proyectos"><div class="w">
+<span class="k">Proyectos creativos</span><h2>Ideas para <em>distintos rubros</em></h2>
+<div class="proj"><div class="ph"><img alt="Cuadrados de postre con azúcar impalpable" src="assets/herreria-lampara.jpg" style="aspect-ratio:4/5"></div>
+<div><span class="pill">Proyecto conceptual</span><h3>Briella Pastelería</h3><p>Idea de contenido para una pastelería artesanal: fotos, Reels y propuesta de comunicación.</p></div></div>
+<div class="proj"><div class="ph"><img alt="Lámpara colgante de hierro con cuatro focos" src="assets/herreria-mesa.jpg" style="aspect-ratio:3/2"><img alt="Mesa de vidrio con base de hierro" src="assets/pasteleria-briella.jpg" style="aspect-ratio:3/2"></div>
+<div><span class="pill">Proyecto conceptual</span><h3>Herrería Domeniconi</h3><p>Propuesta de contenido para un taller de herrería: procesos, trabajos terminados y estilo de marca.</p></div></div>
+</div></section>
+
+<section id="contacto" class="cta"><div class="w">
+<span class="k" style="color:var(--rose)">Contacto</span>
+<h2>Hagamos crecer<br>tu <em>marca</em></h2>
+<p class="lede">¿Tenés un proyecto en mente? Escribime y vemos cómo comunicarlo con contenido que funcione.</p>
+<a class="btn" href="https://instagram.com/candeladomeniconi">@candeladomeniconi</a><a class="btn o" href="mailto:hola@candeladomeniconi.com">hola@candeladomeniconi.com</a>
+</div></section>
+<footer><div class="w">© 2026 Candela Studio</div></footer>
+</body></html>
