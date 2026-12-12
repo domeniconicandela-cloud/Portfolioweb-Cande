@@ -104,9 +104,8 @@ h1 em{display:inline-block;padding-right:.06em}
 
 /* Sobre mí */
 .two{display:grid;gap:32px}
-/* El archivo mide 431 px de ancho: no mostrarla a más de 215 para que siga nítida */
 .yo{display:flex;align-items:flex-end;gap:16px;margin-bottom:24px}
-.yo img{flex:none;width:136px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-foto)}
+.yo img{flex:none;width:152px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-foto)}
 .yo figcaption{font-size:var(--ui);line-height:1.45;color:var(--mute);max-width:20ch;text-wrap:balance}
 .yo b{display:block;font:italic 500 var(--t-tarjeta)/1 'Cormorant Garamond',serif;color:var(--accent);margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
@@ -223,7 +222,7 @@ h1{white-space:nowrap}
 .two>div:first-child .lede{grid-area:3/1}
 .two>div:first-child .yo{grid-area:3/2;justify-self:end;margin:0}
 .yo{gap:24px}
-.yo img{width:208px}
+.yo img{width:clamp(208px,18vw,264px)}
 .chips{margin:32px 0 0;max-width:none}
 .sk{gap:16px}
 .sk div{padding:32px}
