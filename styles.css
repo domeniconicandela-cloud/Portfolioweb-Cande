@@ -150,6 +150,8 @@ h1 em{display:inline-block;padding-right:.06em}
 .cta .lede{margin-bottom:30px;max-width:22ch}
 .cta .btn{background:var(--pop);color:var(--on-pop);margin:0 8px 10px 0}
 .cta .btn.o{background:none;color:inherit}
+.cta .wa{min-height:58px;padding:0 32px;font-size:17px}
+.cta .tip{font-size:15px;line-height:1.4;max-width:34ch;margin:4px 0 26px}
 .cta a:focus-visible{outline-color:currentColor}
 footer{padding:22px 0;background:var(--deep);color:var(--on-deep);font-size:13px}
 
@@ -212,7 +214,8 @@ h1{font-size:clamp(88px,9.7vw,152px);white-space:nowrap}
 .proj{grid-template-columns:1fr 1.1fr;align-items:center;gap:64px;margin-bottom:88px}
 .proj:nth-of-type(even) .ph{order:2}
 .proj p{font-size:17px}
-.cta{padding:120px 0}
+.cta{padding:72px 0}
+.cta .lede{max-width:34ch}
 .cta h2{font-size:clamp(100px,11.4vw,168px);line-height:.84;text-wrap:wrap}
 }
 
