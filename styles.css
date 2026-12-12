@@ -1,30 +1,14 @@
-/* Paleta v3: rosa a sangre + cereza/vino. Cada variable es un rol, no un color suelto. */
+/* Paleta: crema y marrones claros. Cada variable es un rol, no un color suelto.
+   Sin modo oscuro a propósito: la marca se ve siempre en crema. */
 :root{
---page:#FBF4EE;--ink:#2A1216;--mute:#6E4B52;
---bleed:#F5A3B5;--on-bleed:#4A0A20;--h-bleed:#9E0E3A;
---accent:#A30F3D;--on-accent:#FFF3F0;
---tint:#FBDCE2;--card:#FFF9F5;
---deep:#4A0A20;--on-deep:#FBDCE2;--pop:#F5A3B5;--on-pop:#4A0A20;
---line:rgba(74,10,32,.2);--shadow:rgba(74,10,32,.34);--frame:#FFF9F5;
+--page:#FCF7EF;--ink:#2F1D14;--mute:#6E5444;
+--bleed:#E8D2B8;--on-bleed:#3E2619;--h-bleed:#7A4527;
+--accent:#8A5232;--on-accent:#FFF8EE;
+--tint:#F4E7D6;--card:#FFFBF5;
+--deep:#744A33;--on-deep:#FBEFDF;--pop:#EDD6BA;--on-pop:#3E2619;
+--line:rgba(62,38,25,.2);--shadow:rgba(62,38,25,.34);--frame:#FFFBF5;
 --out:cubic-bezier(.23,1,.32,1);--fan:cubic-bezier(.2,.9,.25,1);
-color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-/* Oscuro pensado: vino profundo de base, el rosa pasa a ser la luz y el cierre es el bloque más claro */
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
---page:#1D0710;--ink:#FBEAE8;--mute:#D7AEB7;
---bleed:#430B20;--on-bleed:#FBE1E5;--h-bleed:#F7A6B9;
---accent:#F58FAA;--on-accent:#2A0713;
---tint:#2E0A18;--card:#2A0915;
---deep:#F58FAA;--on-deep:#3A0819;--pop:#5A0A24;--on-pop:#FBDCE2;
---line:rgba(245,163,181,.24);--shadow:rgba(0,0,0,.5);--frame:#FBDCE2;
-color-scheme:dark}}
-:root[data-theme="dark"]{
---page:#1D0710;--ink:#FBEAE8;--mute:#D7AEB7;
---bleed:#430B20;--on-bleed:#FBE1E5;--h-bleed:#F7A6B9;
---accent:#F58FAA;--on-accent:#2A0713;
---tint:#2E0A18;--card:#2A0915;
---deep:#F58FAA;--on-deep:#3A0819;--pop:#5A0A24;--on-pop:#FBDCE2;
---line:rgba(245,163,181,.24);--shadow:rgba(0,0,0,.5);--frame:#FBDCE2;
-color-scheme:dark}
+color-scheme:only light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 52px);-webkit-text-size-adjust:100%}
@@ -58,7 +42,7 @@ nav a:active{transform:scale(.95)}
 .btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 .btn:active,.fab:active,.srv a:active,.more:active{transform:scale(.96)}
 
-/* Portada: rosa a sangre, nombre enorme y los tres reels en abanico */
+/* Portada: latte a sangre, nombre enorme y los tres reels en abanico */
 .hero{background:var(--bleed);color:var(--on-bleed);padding:14px 0 0;overflow:clip}
 .hero .k{font:500 12.5px/1.4 'Bricolage Grotesque',sans-serif;color:inherit;margin-bottom:8px}
 h1{font-size:clamp(58px,21.4vw,120px);line-height:.82;letter-spacing:-.035em;margin-left:-.04em;color:var(--h-bleed)}
@@ -92,7 +76,7 @@ h1 em{display:inline-block;padding-right:.06em}
 .stats .w div:first-child span{font:500 19px/1.2 'Bricolage Grotesque',sans-serif;color:var(--ink);margin-top:.7em;max-width:none}
 .stats .w div+div+div,.stats .w div:nth-child(2){border-top:2px solid var(--ink);padding-top:12px}
 
-/* Sobre mí: una frase grande y tres tarjetas rosa */
+/* Sobre mí: una frase grande y tres tarjetas */
 .lede{font:500 clamp(27px,3.4vw,40px)/1.12 'Cormorant Garamond',serif;letter-spacing:-.01em;max-width:24ch}
 .two{display:grid;gap:30px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
@@ -116,7 +100,7 @@ h1 em{display:inline-block;padding-right:.06em}
 .srv small{display:block;margin:14px 0 20px;font-size:13px;font-weight:500;color:var(--mute)}
 .srv a{margin-top:auto;min-height:46px;align-self:flex-start}
 
-/* Casos: la prueba. Uno rosa, uno vino. */
+/* Casos: la prueba. Uno claro, uno marrón. */
 .case{display:grid;gap:26px;background:var(--tint);padding:28px 20px;border-radius:28px;margin-bottom:14px}
 .case+.case{background:var(--deep);color:var(--on-deep)}
 .case h3{font-size:clamp(44px,7vw,84px);line-height:.88;letter-spacing:-.03em}
